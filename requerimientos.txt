@@ -1,0 +1,7 @@
+-------------Se necesita el comando de las librerías en la API----------
+pip install fastapi "uvicorn[standard]" sqlalchemy requests python-multipart pymysql
+
+------------Modificar el puerto para la base de datos----------------
+# Ejemplo de cadena de conexión
+DATABASE_URL = "mysql+pymysql://usuario:password@localhost:3306/bd_u3"
+engine = create_engine(DATABASE_URL)
